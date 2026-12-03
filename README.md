@@ -1,4 +1,6 @@
-## Hi there 👋
+## Hi, I'm Savithri 👋
+
+Operations analyst with an M.S. in Data Science. I work with large-scale financial and membership data, and build models and dashboards that turn it into decisions.
 
 <!--
 **savi3alwis/savi3alwis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
