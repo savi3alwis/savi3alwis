@@ -28,5 +28,5 @@ Operations analyst with an M.S. in Data Science. I work with large-scale financi
 - B.S. Actuarial Science, University of Illinois Urbana-Champaign
 
 ## Connect
-[LinkedIn](www.linkedin.com/in/savithri-alwis-m-s-69b938179) · [Email](mailto:savialwis@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/savithri-alwis-m-s-69b938179) · [Email](mailto:savialwis@gmail.com)
 
