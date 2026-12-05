@@ -20,7 +20,7 @@ Operations analyst with an M.S. in Data Science. I work with large-scale financi
 | Project | Description |
 |---|---|
 | [Stock Signal Prediction](https://github.com/savi3alwis/stock-signal-prediction) | Machine learning model for buy/sell signals |
-| [Project 2](https://github.com/savi3alwis/employee-attrition-tableau-dashboard) | One-line description |
+| [Employee Attrition Dashboard](https://github.com/savi3alwis/employee-attrition-tableau-dashboard) | One-line description |
 | [Project 3](link) | One-line description |
 
 ## Education
